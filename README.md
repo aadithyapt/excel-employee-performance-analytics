@@ -2,7 +2,11 @@
 
 I analyze employee performance with Excel and use department-level KPIs, rating distributions and productivity metrics to support workforce review. This project uses the original dataset of 500 employee records across Finance, HR, IT, Marketing and Sales.
 
-![Rendered interactive employee performance dashboard](dashboard_preview.png)
+![Data-derived interactive dashboard design](interactive_preview.png)
+
+**[Explore the interactive dashboard](dashboard.html)** — download the HTML file and open it in a browser. Use the filter and Reset button to explore the calculated views offline.
+
+[View the redesigned Excel workbook preview](dashboard_preview.png). The native workbook and the additional browser dashboard use the same source data.
 
 ## Key findings
 
