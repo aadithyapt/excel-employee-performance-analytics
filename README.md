@@ -1,42 +1,34 @@
-# EXCEL-PROJECT
-# Employee Performance Evaluation in Excel
+# Employee performance analytics | Microsoft Excel
 
-## Project Overview
+I analyze employee performance with Excel and use department-level KPIs, rating distributions and productivity metrics to support workforce review. This project uses the original dataset of 500 employee records across Finance, HR, IT, Marketing and Sales.
 
-This project evaluates employee performance using Excel's powerful functions such as `COUNTIF`, `SUMIF`, `AVERAGEIF`, and `RANK`. The dataset contains 500 records with details like tasks completed, hours worked, and performance ratings. The goal is to generate insights into employee performance, rank employees, and identify top performers across various departments.
+![Rendered interactive employee performance dashboard](dashboard_preview.png)
 
-## Features
+## Key findings
 
-- Count tasks completed by each employee using `COUNTIF`.
-- Sum hours worked for employees in specific departments using `SUMIF`.
-- Calculate average performance ratings per department using `AVERAGEIF`.
-- Rank employees based on their performance rating using `RANK`.
-- Visualize performance data with various charts.
+| Metric | Value |
+|---|---:|
+| Employee records | 500 |
+| Tasks completed | 33,408 |
+| Hours worked | 73,953 |
+| Average rating | 3.06 / 5 |
+| Rated 4 or above | 141 (28.2%) |
 
-## Dataset
+IT has the highest average rating (3.16); Marketing has the most employee records in this sample (120). I compare productivity and rating distribution alongside volume rather than relying on a single measure.
 
-The dataset includes the following columns:
-- **Employee ID**: Unique identifier for each employee (e.g., E0001).
-- **Name**: Name of the employee.
-- **Department**: Department in which the employee works (HR, IT, Marketing, Finance, Sales).
-- **Tasks Completed**: Number of tasks completed by the employee (ranges from 30 to 100).
-- **Hours Worked**: Total hours worked by the employee (ranges from 100 to 200).
-- **Performance Rating**: Employee's performance rating on a scale of 1.0 to 5.0.
+## Project files
 
-## Usage
+- **[Interactive Excel dashboard](Employee_Performance_Dashboard.xlsx)** — includes a department selector, KPI formulas, department comparison and rating distribution charts.
+- [Employee metrics CSV](employee_metrics.csv) — original metrics and employee IDs; names omitted from this newer analytical copy.
+- [Original source workbook](Employee_Performance_Evaluation.xlsx) — retained unchanged.
 
-1. **Open the Excel File**: Download and open the `Employee_Performance_Evaluation.xlsx` file.
-2. **Explore the Data**: Review the dataset and calculated fields such as total tasks, hours worked, and performance rankings.
-3. **View Charts**: Examine the charts to visualize performance trends and departmental summaries.
-4. **Modify and Analyze**: Add your data, tweak the formulas, or create new charts to conduct further analysis.
+## How I approach the analysis
 
-## Insights
+1. Separate the source records from the analysis and reporting views.
+2. Aggregate indicators with SUMIFS, COUNTIFS and AVERAGEIFS.
+3. Use a department dropdown to update selected-department KPIs and rating distribution. The department comparison chart intentionally retains the full comparison.
+4. Review the source records, check rating bands and interpret the results with the available context.
 
-- The dataset covers 500 employee records across five departments.
-- The **IT** and **Sales** departments generally have higher task completion rates.
-- Employees' performance ratings vary, allowing for the identification of top performers and areas for improvement.
+Open the .xlsx in Microsoft Excel and change the Department dropdown in Dashboard!C5. The workbook was rendered and its All/Finance filter totals were reconciled to the source. Native Excel desktop behavior has not been independently tested here.
 
-## License
-
-This project is licensed under the MIT License.
-
+[Connect with me on LinkedIn](https://www.linkedin.com/in/adithyapt/)
